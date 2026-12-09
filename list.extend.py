@@ -1,0 +1,6 @@
+#EXTEND
+
+a =[10,20,30]
+b =[40,50]
+a.extend(b)
+print(a)
